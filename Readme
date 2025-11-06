@@ -1,0 +1,53 @@
+chatapp/
+│
+├── frontend/                # React / Vite / Next.js app
+│   ├── public/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/           # or "screens" if using React Router
+│   │   ├── context/         # (optional) auth or socket context
+│   │   ├── utils/
+│   │   ├── hooks/
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   ├── package.json
+│   └── vite.config.js
+│
+├── backend/                 # Node.js / Express / Socket.io / MongoDB
+│   ├── src/
+│   │   ├── config/          # DB connection, environment setup
+│   │   ├── models/          # Mongoose schemas
+│   │   ├── routes/          # Express routes
+│   │   ├── controllers/     # Route logic
+│   │   ├── middlewares/
+│   │   ├── socket/          # Socket.io events
+│   │   ├── utils/
+│   │   └── server.js        # Entry point
+│   ├── package.json
+│   └── .env
+│
+├── .gitignore
+├── README.md
+└── package.json             # (optional) only if you want to manage both with one command
+
+
+
+backend/
+├── src/
+│   ├── config/
+│   │   └── db.js              # MongoDB connection
+│   ├── models/
+│   │   ├── User.js
+│   │   └── Message.js
+│   ├── routes/
+│   │   ├── authRoutes.js
+│   │   └── messageRoutes.js
+│   ├── controllers/
+│   │   ├── authController.js
+│   │   └── messageController.js
+│   ├── socket/
+│   │   └── socketHandler.js   # all socket.io logic here
+│   ├── utils/
+│   └── server.js              # entry point
+├── .env
+└── package.json
