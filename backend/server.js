@@ -1,7 +1,11 @@
-require("dotenv").config();
+const dotenv = require("dotenv");
 const express = require("express");
 const Data = require("./data");
+const connectDB = require("./src/config/db");
 
+dotenv.config(); 
+
+connectDB()
 const app = express();
 const PORT = process.env.PORT || 5000; // ✅ changed from 5173 to 5000
 

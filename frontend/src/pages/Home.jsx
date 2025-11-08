@@ -8,8 +8,11 @@ import ContactUsPage from '../components/Contact'
 const Home = () => {
   return (
     <div>
-      <Navbar/>
+      <div className="flex flex-col gap-6">
+<Navbar/>
       <HeroSection/>
+      </div>
+      
       <WhyUs/>
       <About/>
       <ContactUsPage/>

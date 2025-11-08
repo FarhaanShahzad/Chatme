@@ -9,7 +9,9 @@ const HeroSection = () => {
     <div className="flex flex-col items-center justify-center min-h-[70vh] w-[90%] max-w-6xl mx-auto text-center space-y-8">
       {/* Heading */}
       <div className="space-y-4">
-        <h1 className="text-4xl md:text-5xl font-bold">Where work happens</h1>
+                <h1 className="text-4xl md:text-5xl font-bold bg-gray-100">Chatme</h1>
+
+        <h1 className="text-3xl md:text-4xl font-bold">Where work happens</h1>
         <p className="text-lg md:text-xl text-gray-600">
           Share it. Discuss it. Get it done
         </p>
